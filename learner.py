@@ -215,3 +215,9 @@ class Learner(nn.Module):
         :return:
         """
         return self.vars
+
+    def trainable_param_count(self):
+        """
+        :return: total number of trainable parameters in self.vars
+        """
+        return sum(p.numel() for p in self.vars)
