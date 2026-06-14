@@ -36,6 +36,9 @@ class Meta(nn.Module):
         self.meta_optim = optim.Adam(self.net.parameters(), lr=self.meta_lr)
 
 
+    def inner_lr(self):
+        """Return the inner-loop (fast) learning rate as a plain float."""
+        return float(self.update_lr)
 
 
     def clip_grad_by_norm_(self, grad, max_norm):
