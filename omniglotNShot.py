@@ -165,6 +165,8 @@ class OmniglotNShot:
 
         return next_batch
 
+    def query_set_size(self):
+        return int(self.n_way * self.k_query)
 
 
 
