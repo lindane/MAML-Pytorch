@@ -62,6 +62,14 @@ class Meta(nn.Module):
         return total_norm/counter
 
 
+    def finetune_step_count(self) -> int:
+        """
+        Return the number of inner-loop (finetune) steps used at test time.
+        :return: int
+        """
+        return self.update_step_test
+
+
     def forward(self, x_spt, y_spt, x_qry, y_qry):
         """
 
