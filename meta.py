@@ -38,6 +38,9 @@ class Meta(nn.Module):
 
 
 
+    def finetune_step_count(self):
+        return int(self.update_step_test)
+
     def clip_grad_by_norm_(self, grad, max_norm):
         """
         in-place gradient clipping.
