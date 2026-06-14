@@ -179,6 +179,9 @@ class MiniImagenet(Dataset):
         # as we have built up to batchsz of sets, you can sample some small batch size of sets.
         return self.batchsz
 
+    def num_classes(self):
+        return self.cls_num
+
 
 if __name__ == '__main__':
     # the following episode is to view one set of images via tensorboard.
