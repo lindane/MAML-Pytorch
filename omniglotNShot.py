@@ -165,7 +165,12 @@ class OmniglotNShot:
 
         return next_batch
 
-
+    def query_set_size(self):
+        """
+        Returns the total number of query samples per task (n_way * k_query).
+        :return: int
+        """
+        return int(self.n_way * self.k_query)
 
 
 
