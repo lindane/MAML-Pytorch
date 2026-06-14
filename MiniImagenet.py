@@ -72,6 +72,12 @@ class MiniImagenet(Dataset):
 
         self.create_batch(self.batchsz)
 
+    def num_classes(self):
+        """
+        :return: total number of classes in the dataset
+        """
+        return self.cls_num
+
     def loadCSV(self, csvf):
         """
         return a dict saving the information of csv
