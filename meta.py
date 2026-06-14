@@ -38,6 +38,12 @@ class Meta(nn.Module):
 
 
 
+    def inner_lr(self):
+        """
+        :return: inner-loop learning rate as a plain float
+        """
+        return float(self.update_lr)
+
     def clip_grad_by_norm_(self, grad, max_norm):
         """
         in-place gradient clipping.
