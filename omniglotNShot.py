@@ -93,6 +93,13 @@ class OmniglotNShot:
 
     # print("after norm:", "mean", self.mean, "max", self.max, "min", self.min, "std", self.std)
 
+    def support_set_size(self):
+        """
+        Returns the size of the support set: n_way * k_shot.
+        :return: int
+        """
+        return int(self.n_way * self.k_shot)
+
     def load_data_cache(self, data_pack):
         """
         Collects several batches data for N-shot learning
