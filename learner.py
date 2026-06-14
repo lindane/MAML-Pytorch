@@ -209,6 +209,10 @@ class Learner(nn.Module):
                     if p.grad is not None:
                         p.grad.zero_()
 
+    def trainable_param_count(self):
+        """Return the total number of elements in self.vars (int)."""
+        return sum(p.numel() for p in self.vars)
+
     def parameters(self):
         """
         override this function since initial parameters will return with a generator.
